@@ -18,12 +18,12 @@ im too shy to approach people so plz int first<br>
 
 
 **main interests**<br>
-homestuck
+erha, svsss
 
 **other interests**<br>
-svsss, tgcf, erha, mdzs,<br>
-hannibal, eddsworld, south park,<br>
-fact attack adventures, sally face,<br>
+tgcf, mdzs, hannibal<br>
+eddsworld, south park,<br>
+homestuck, sally face,<br>
 roblox(tmirb, bad things, tror, waapp),<br>
 hetalia, jeff the killer,<br>
 ++ mor stuff m lazy 2 list..<br>
