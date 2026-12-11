@@ -40,6 +40,6 @@ hi s.a.d group ily oki
 </table>
 
 <p align="center" dir="auto"> 
-  ㅤ
+ ㅤ<br>
 if i blocked you it's because i assumed youre a spam-follow acc ^_^'' <br>
 <br> lmk in my ata if otherwise!
