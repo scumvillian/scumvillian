@@ -28,7 +28,7 @@ roblox(tmirb, bad things, tror, waapp),<br>
 hetalia, jeff the killer,<br>
 ++ mor stuff m lazy 2 list..<br>
 
-hi s.a.d group ily oki
+hi s.a.d.y group ily oki
 
 
 
