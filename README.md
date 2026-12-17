@@ -42,4 +42,4 @@ hi s.a.d.y group ily oki
 <p align="center" dir="auto"> 
  ㅤ<br>
 if i blocked you it's because i assumed youre a spam-follow acc ^_^'' <br>
-<br> lmk in my ata if otherwise!
+lmk in my ata if otherwise!
