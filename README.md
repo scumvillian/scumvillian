@@ -21,7 +21,7 @@ im too shy to approach people so plz int first<br>
 erha, svsss
 
 **other interests**<br>
-tgcf, mdzs, hannibal<br>
+tgcf, mdzs, baxian!, hannibal<br>
 eddsworld, south park,<br>
 homestuck, sally face,<br>
 roblox(tmirb, bad things, tror, waapp),<br>
