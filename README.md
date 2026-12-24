@@ -21,14 +21,14 @@ im too shy to approach people so plz int first<br>
 erha, svsss
 
 **other interests**<br>
-tgcf, mdzs, baxian!, hannibal<br>
-eddsworld, south park,<br>
+tgcf, mdzs, baxian!, ne zha,<br>
+eddsworld, south park, hannibal,<br>
 homestuck, sally face,<br>
 roblox(tmirb, bad things, tror, waapp),<br>
 hetalia, jeff the killer,<br>
 ++ mor stuff m lazy 2 list..<br>
 
-hi s.a.d.y group ily oki
+hi h.a.m.y group ily oki
 
 
 
