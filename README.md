@@ -6,6 +6,8 @@ i block freely,⠀⠀c+h friendly⠀⠀w2i
 <p align="center" dir="auto"> 
 im too shy to approach people so plz int first<br>
 ㅤ<br>
+<p align="right"> <sup>
+  used to be @rochuns </sup>
 
 <p align="center" dir="auto"> 
 
