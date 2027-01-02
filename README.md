@@ -20,10 +20,10 @@ im too shy to approach people so plz int first<br>
 
 
 **main interests**<br>
-erha, svsss
+erha, svsss, nezha
 
 **other interests**<br>
-tgcf, mdzs, baxian!, ne zha,<br>
+tgcf, mdzs, baxian!<br>
 eddsworld, south park, hannibal,<br>
 homestuck, sally face,<br>
 roblox(tmirb, bad things, tror, waapp),<br>
